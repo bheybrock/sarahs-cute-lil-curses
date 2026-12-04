@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#252629">
+  <title>Sarah's Cute Lil Curses</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Ccircle cx='40' cy='40' r='37' fill='%23522439' stroke='%23e681aa' stroke-width='3'/%3E%3Cpath d='M40 9L48.5 28.3L69.5 30.4L53.8 44.5L58.2 65.1L40 54.5L21.8 65.1L26.2 44.5L10.5 30.4L31.5 28.3Z' fill='%23efc879'/%3E%3Cpath d='M40 9L58.2 65.1L10.5 30.4H69.5L21.8 65.1Z' fill='none' stroke='%23a3683d'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="curses.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <a class="wordmark" href="./index.html" aria-label="Lil Curse Co. home"><span aria-hidden="true">✷</span> LIL CURSE CO.</a>
+      <a href="#spellbook">The spellbook <span aria-hidden="true">↘</span></a>
+    </header>
+
+    <div class="game">
+      <div class="intro">
+        <h1>Sarah's Cute<br>Lil <em>Curses</em></h1>
+        <p>Spin the Wheel of Destiny to bestow a tiny inconvenience on someone you adore.</p>
+        <form id="cast">
+          <label for="recipient">Who’s the lucky soul?</label>
+          <input id="recipient" name="recipient" type="text" placeholder="Enter a first name or nickname" maxlength="60" autocomplete="off" required>
+          <p class="spin-hint">Then press the smiling star to spin. <span aria-hidden="true">✦</span></p>
+        </form>
+        <noscript><p>Turn on JavaScript to spin the wheel.</p></noscript>
+      </div>
+
+      <figure class="wheel-panel" aria-label="Wheel of Destiny: categories of tiny inconveniences">
+        <svg class="wheel-sky" id="wheel-sky" aria-hidden="true"></svg>
+        <span class="star star-a" aria-hidden="true">✧</span>
+        <span class="star star-b" aria-hidden="true">✦</span>
+        <span class="star star-c" aria-hidden="true">✦</span>
+        <span class="star star-d" aria-hidden="true">✧</span>
+        <span class="star star-e" aria-hidden="true">✦</span>
+        <span class="star star-f" aria-hidden="true">✧</span>
+        <span class="star star-g" aria-hidden="true">✦</span>
+        <span class="star star-h" aria-hidden="true">✧</span>
+        <div class="wheel-frame">
+          <svg class="wheel" id="wheel" viewBox="0 0 420 420" aria-hidden="true"></svg>
+          <svg class="stardust" id="stardust" viewBox="0 0 420 420" aria-hidden="true"></svg>
+          <button class="hub" type="submit" id="spin" form="cast" aria-label="Spin the Wheel of Destiny" disabled>
+            <svg viewBox="0 0 80 80" aria-hidden="true">
+              <circle class="hub-rim" cx="40" cy="40" r="37"/>
+              <path class="hub-star" d="M40 9L48.5 28.3L69.5 30.4L53.8 44.5L58.2 65.1L40 54.5L21.8 65.1L26.2 44.5L10.5 30.4L31.5 28.3Z"/>
+              <path class="hub-pentagram" d="M40 9L58.2 65.1L10.5 30.4H69.5L21.8 65.1Z"/>
+              <path class="hub-face" d="M34 38v2m12-2v2m-9 5q3 3 6 0"/>
+              <path class="hub-cheeks" d="M29 43h2m18 0h2"/>
+            </svg>
+          </button>
+          <svg class="pointer" viewBox="0 0 40 48" aria-hidden="true">
+            <path class="pointer-back" d="M3 9Q14-1 20 7Q26-1 37 9Q39 15 33 23L22 44Q20 48 18 44L7 23Q1 15 3 9Z"/>
+            <path class="pointer-heart" d="M14 16C14 12 19 12 20 16C21 12 26 12 26 16Q26 20 20 24Q14 20 14 16Z"/>
+          </svg>
+        </div>
+        <figcaption><span aria-hidden="true">✦</span> THE WHEEL OF DESTINY <span aria-hidden="true">✦</span></figcaption>
+      </figure>
+
+      <section class="ticket" aria-label="Curse result">
+        <span class="seal" id="seal" aria-hidden="true">☾</span>
+        <div class="ticket-content" role="status" aria-atomic="true">
+          <p class="ticket-label" id="result-label">FORTUNE TICKET</p>
+          <h2 id="result-title">A tiny curse awaits</h2>
+          <p id="result-text">Your spin will reveal one mildly inconvenient fate.</p>
+        </div>
+        <div class="copy-actions" id="copy-actions" hidden>
+          <button type="button" class="copy" id="copy">Copy curse</button>
+          <p id="copy-feedback" role="status"></p>
+        </div>
+        <textarea id="manual-copy" hidden readonly aria-label="Curse text to copy"></textarea>
+      </section>
+    </div>
+
+    <details id="spellbook">
+      <summary><span aria-hidden="true">✧</span> The spellbook <small id="curse-count"></small></summary>
+      <div id="catalog" class="catalog"></div>
+    </details>
+  </main>
+</body>
+</html>
