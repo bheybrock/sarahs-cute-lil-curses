@@ -27,6 +27,8 @@ const categories = [
     ["The Invisible Remote", "May the remote always be the exact same color as the thing you set it on."],
     ["The Rug With Opinions", "May one corner of your rug curl back up as soon as you flatten it."],
     ["The Extra Lap", "May the fitted lid for your leftovers be three containers deeper than seems reasonable."],
+    ["Undeck the Halls", "May your tidings be bad and your halls undecked."],
+    ["The Delivery Paradox", "May your Amazon packages always arrive a day after you need them, except when you’re away, in which case they arrive a day early."],
   ] },
   { name: "Food & Drink", symbol: "chalice", color: "#78324c", curses: [
     ["The missing spoon", "May your favorite spoon disappear just when you need it."],
@@ -46,6 +48,8 @@ const categories = [
     ["The Tiny Garnish", "May the lemon wedge that came with your water have exactly one drop to give."],
     ["The Popcorn Holdout", "May one kernel pop the instant you decide it's time to open the bag."],
     ["The Cookie Slide", "May your cookie lose its last bite to your tea just before you lift it out."],
+    ["The Vending Machine Veto", "May your dollars be too crumpled to be accepted by vending machines."],
+    ["The Oreo Split", "May your Oreos never open with the creme tidily on one side."],
   ] },
   { name: "Work", symbol: "hourglass", color: "#835220", curses: [
     ["The meeting hydra", "May every canceled meeting sprout two more in its place."],
@@ -63,6 +67,7 @@ const categories = [
     ["The Double Desk Drawer", "May the thing you need be in whichever drawer you didn't open first."],
     ["The Multiformat Calendar", "May every date you copy into a spreadsheet arrive in a different format."],
     ["The Loading Dot", "May the file you need finish loading exactly as you start explaining why it hasn't loaded."],
+    ["The Cursed Pencil Case", "May your pens be dry and your pencils chewed."],
   ] },
   { name: "Texting", symbol: "crystalBall", color: "#294a62", curses: [
     ["The Typing Dots of Destiny", "May the typing bubble linger for a full minute before delivering “lol.”"],
@@ -107,6 +112,8 @@ const categories = [
     ["The Wrong Side of the Menu", "May you practice ordering the special right up until you discover you were reading the dessert menu."],
     ["The Seat Shuffle", "May the chair you pick be the one everyone needs to scoot past."],
     ["The One-Word Callback", "May a stranger ask you to repeat only the word you were most unsure how to pronounce."],
+    ["The Elevator to Nowhere Fast", "May your elevators always be stinky and slow."],
+    ["The Family Megaphone", "May your relatives be loud and wrong."],
   ] },
   { name: "Body", symbol: "palm", color: "#315849", curses: [
     ["The wandering hair", "May one unusually long stray hair pop up in a new spot after every pluck."],
